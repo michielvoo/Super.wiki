@@ -1,4 +1,4 @@
-# Super Nintendo スーパーファミコン CPU
+# Super Nintendo スーパーファミコン S-CPU
 
 The Super Nintendo CPU (S-CPU) is a Ricoh 5A22 processor, which is based on a WDC 65816 core. A 65816 processor can operate in 2 modes: native mode and emulation mode. In emulation mode a 65816 processor emulates a 6502 processor. A 65816 starts in emulation mode, and can be switched to native mode by executing the `clc` instruction to set the carry flag to 0, followed by the `xce` instruction to exchange the carry flag with the emulation flag.
 
@@ -111,14 +111,14 @@ When a hardware interrupt (reset, NMI, IRQ, or abort) or software interrupt (bre
 
 To handle an interrupt a pointer to the address of the interrupt handler (in bank 0) must be set in the interrupt vector table, according to the table below:
 
-|     Address | Interrupt |
-|------------:|-----------|
-|    `$FFE4,5`| COP       |
-|    `$FFE6,7`| BRK       |
-|    `$FFE8,9`| Abort     |
-|    `$FFEA,B`| NMI       |
-|    `$FFEE,F`| IRQ       |
-|    `$FFFC,D`| Reset     |
+|   Address | Interrupt |
+|----------:|-----------|
+|    `$FFE4`| COP       |
+|    `$FFE6`| BRK       |
+|    `$FFE8`| Abort     |
+|    `$FFEA`| NMI       |
+|    `$FFEE`| IRQ       |
+|    `$FFFC`| Reset     |
 
 After a reset or powerup P is set to `%00110100` (emulation mode, binary mode, 8-bit mode for A and X/Y), and S is initialized to `%00010000` (stack at `$0100`).
 
@@ -169,3 +169,5 @@ The S-CPU supports 25 addressing modes, consisting of (combinations of) general 
 | |xya    |Block move                     |`mvp $12,$34`  |                                       |
 
 *) 24-bit effective address mode
+
+--
