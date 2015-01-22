@@ -127,13 +127,13 @@ After a reset or powerup P is set to `%00110100` (emulation mode, binary mode, 8
 
 The S-CPU supports 25 addressing modes, consisting of (combinations of) general modes which determine how the effective address for the instruction is established.
 
-*Indexed* `,x`/`,y`: the value of X or Y is added to the operand (`operand,x`), or, when combined with indirect mode, it is added to the operand before fetching an address from memory (pre-indexing `(operand,x)`), or after an address was fetched from memory (postindexing `(operand),x`).
+**Indexed** `,x`/`,y`: the value of X or Y is added to the operand (`operand,x`), or, when combined with indirect mode, it is added to the operand before fetching an address from memory (pre-indexing `(operand,x)`), or after an address was fetched from memory (postindexing `(operand),x`).
 
-*Indirect* `()`/`[]`: the base or effective address is fetched from memory using a pointer (based on the operand, optionally combined with D and/or X/Y, shown as `<...>` in the table below).
+**Indirect** `()`/`[]`: the base or effective address is fetched from memory using a pointer (based on the operand, optionally combined with D and/or X/Y, shown as `<...>` in the table below).
 
-*Direct*: in direct mode D is used as an offset for the 8-bit operand and bank zero is default, unless direct mode is combined with indirect mode, in which case DB is used (unless combined with long mode).
+**Direct**: in direct mode D is used as an offset for the 8-bit operand and bank zero is default, unless direct mode is combined with indirect mode, in which case DB is used (unless combined with long mode).
 
-*Absolute*: DB is used as an offset for a 16-bit operand, or the instruction uses a 24-bit operand.
+**Absolute**: DB is used as an offset for a 16-bit operand, or the instruction uses a 24-bit operand.
 
 
 |24-bit|Code|Mode                         |Example        |Effective address or constant value    |
