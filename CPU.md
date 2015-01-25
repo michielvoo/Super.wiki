@@ -136,7 +136,7 @@ The S-CPU supports 25 addressing modes, consisting of (combinations of) general 
 **Absolute**: DB is used as an offset for a 16-bit operand, or the instruction uses a 24-bit operand.
 
 
-|24-bit|Code|Mode                         |Example        |Effective address or constant value    |
+|24-bit|Code|Addressing mode              |Example        |Effective address (or constant value)  |
 |:-:|:---:|-------------------------------|---------------|---------------------------------------|
 | |A      |Accumulator                    |`dec a`        |(accumulator)                          |
 | |i      |Implied                        |`clc`          |(implied)                              |
