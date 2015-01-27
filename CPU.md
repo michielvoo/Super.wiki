@@ -14,10 +14,10 @@ The S-CPU has 24 address lines and with a 24-bit address space it can address 16
 
 The S-CPU has the following built-in registers: 
 
-- 1 status register: *Processor Status*
-- 3 general purpose registers: *Accumulator*, *X Index* and *Y Index*
-- 2 registers to assist addressing: *Direct* and *Data Bank*
-- 3 registers for program control: *Program Counter*, *Program Bank* and *Stack Pointer*
+- 1 status register: **Processor Status**
+- 3 general purpose registers: **Accumulator**, **X Index** and **Y Index**
+- 2 registers to assist addressing: **Direct** and **Data Bank**
+- 3 registers for program control: **Program Counter**, **Program Bank** and **Stack Pointer**
 
 
 ### Processor Status (P)
