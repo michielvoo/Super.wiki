@@ -11,6 +11,6 @@ The Super Nintendo uses the RGB color model to define colors. A color is defined
 |Black  |`#%0000000000000000`|`#$0000`|
 |White  |`#%0111111111111111`|`#$7CFF`|
 
-Up to 256 distinct colors can be stored at any given time in 512KiB of **CGRAM**. Color data in CGRAM can be read from the `CGDATAREAD` port, and written through the `CGDATA` port, using the `CGADD` addressing register. The CGRAM ports implement double-read and double-write to map a single address in `CGADD` to a word value in CGRAM.
+Up to 256 distinct colors can be stored in **CGRAM** (512KiB). Color data in CGRAM can be read from the `CGDATAREAD` port and written through the `CGDATA` port, using the `CGADD` addressing register. The CGRAM ports implement double-read and double-write.
 
-Colors in CGRAM are logically grouped into palettes. Each palette can be referred to by the address of its first color. The first color in any palette is the transparent color: pixels that are assigned that color are trated as transparant.
+Colors in CGRAM are logically grouped into palettes. Each palette can be referred to by the address of its first color. The first color in any palette is the transparent color: pixels that are assigned that color are treated as transparant.
