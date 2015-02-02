@@ -1,6 +1,6 @@
 # Super Nintendo スーパーファミコン sprites
 
-The Super Nintendo supports up to 128 independent sprites. Sprite data is stored in **Object Attribute Memory** (OAM). The sprite data refers to locations in VRAM and CGRAM for tile data and color data respectively.
+The Super Nintendo supports up to 128 independent sprites. Sprite data is stored in Object Attribute Memory (OAM). The sprite data refers to locations in VRAM and CGRAM for tile data and color data respectively.
 
 Sprite data in OAM can be read from the `OAMDATAREAD` port and written through the `OAMDATA` port, using the `OAMADDL` and `OAMADDH` addressing registers. The address auto-increments after each read or write. Writes are buffered until the high order byte of the word is written.
 
@@ -18,3 +18,5 @@ Sprite data records in **table 1**:
 Sprite data record in **table 2**:
 * size toggle bit
 * x-coordinate most-significant bit
+
+See also: [Tiles.md]
