@@ -1,5 +1,3 @@
-# Super Nintendo スーパーファミコン tiles
-
 All tile data is stored in video RAM (VRAM, 64KiB).
 
 Data in VRAM can be read from the `VMDATAREAD`, `VMDATALREAD` and `VMDATAHREAD` ports and written through the `VMDATA`, `VMDATAL` and `VMDATAH` ports, using the `VMADD`, `VMADDL` and `VMADDH` addressing registers. The `VMAIN` register can be used to control the addressing mode for the VRAM ports. The addressing registers point to individual words in VRAM, not bytes.
