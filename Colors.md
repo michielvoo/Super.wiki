@@ -1,5 +1,3 @@
-# Super Nintendo スーパーファミコン colors
-
 The Super Nintendo uses the RGB color model to define colors. A color is defined by specifying the values for its separate red (R), green (G) and blue (B) components. A colors is stored in memory using the lower 15 bits of a word: 3 sets of 5 bits to specify the value of each primary color, in the order B, G, R (from most significant to least significant bits). This representation allows for 32768 unique colors.
 
 |Color  |Binary              |Hex     |
