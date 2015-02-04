@@ -19,7 +19,7 @@ Tilemaps are two-dimensional arrays of word-sized records. The size of a tilemap
 
 Each record in a tilemap is a word. Each tilemap requires 32 × 32 = 1024 records (2048 bytes in VRAM). For the purpose of referring to tilemaps the VRAM can be divided into 32 segments of 2048 bytes each. Tilemap segments are numbered from 0 to 31. To obtain the corresponding VRAM address the segment number is shifted left by 10 (see `BG1/2/3/4SC` in [Background.md]).
 
-(Example: segment 1 corresponds to address 1024, which corresponds to byte offset 2048.)
+(Example: tilemap segment 1 corresponds to address 1024, which corresponds to byte offset 2048.)
 
 Tile data record in tilemap:
 * tile number (10 bits)
@@ -30,18 +30,8 @@ Tile data record in tilemap:
 
 ## Characters
 
-The tile number is used to calculate the address of the tile's character in the VRAM. This is calculated relative to the character segment. For the purpose of referring to characters the VRAM can be divided into 8 segments of 8192 bytes each. Tile graphics segments are numbered from 0 to 7. To obtain the corresponding VRAM address the segment number is shifted left by 12 (see `BG12NBA` and `BG34NBA` in [Background.md]). 
+The tile number is used to calculate the address of the tile's character in the VRAM. This is calculated relative to the character segment. For the purpose of referring to characters the VRAM can be divided into 8 segments of 8192 bytes each. Character segments are numbered from 0 to 7. To obtain the corresponding VRAM address the segment number is shifted left by 12 (see `BG12NBA` and `BG34NBA` in [Background.md]). 
 
-(Example: segment 1 corresponds to address 4096, which corresponds to byte offset 8192.)
+(Example: character segment 1 corresponds to address 4096, which corresponds to byte offset 8192.)
 
-## Bitplanes
-
-Characters are stored in bitplanes. Each plane contains a bitmap, and corresponding bits set to 1 in different planes are combined to refer to a color in the character's color palette (set in the tilemap). The number of colors available for a tile depends on the the tile's background layer and the background mode. The number of bitplanes required for a tile depends on the number of available colors:
-
--   4 colors: 2 planes
--  16 colors: 4 planes
-- 256 colors: 8 planes
-
-Tiles are divided into rows of pixels. Each row of a tile is stored for 2 planes consecutively. For 8×8 pixels a single row requires 1 word, for 16×16 a single row requires two words.
-
-See also: [Colors.md], [Background.md], [Sprites.md]
+See also: [Characters.md], [Colors.md], [Background.md], [Sprites.md]
