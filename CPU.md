@@ -1,5 +1,3 @@
-# Super Nintendo スーパーファミコン S-CPU
-
 The Super Nintendo CPU (S-CPU) is a Ricoh 5A22 processor, which is based on a WDC 65816 core. A 65816 processor can operate in 2 modes: native mode and emulation mode. In emulation mode a 65816 processor emulates a 6502 processor. A 65816 starts in emulation mode, and can be switched to native mode by executing the `clc` instruction to set the carry flag to 0, followed by the `xce` instruction to exchange the carry flag with the emulation flag.
 
 This document assumes native mode operation of the S-CPU.
