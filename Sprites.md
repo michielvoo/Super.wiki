@@ -19,4 +19,4 @@ Sprite data record in **table 2**:
 * size toggle bit
 * x-coordinate most-significant bit
 
-See also: [Characters.md], [Tiles.md]
+See also: [[Characters]], [[Tiles]]
