@@ -1,5 +1,3 @@
-# Super Nintendo スーパーファミコン backgrounds
-
 The Super Nintendo supports up to 4 background layers. The actual number of available background layers depends on the selected background mode, ranging from mode 0 through mode 7. The background mode also determines the number of available colors for each individual background layer. The background mode is set in the lower 3 bits of `BGMODE`. 
 
 Each background layer is made up of a set of tiles organized into one or more two-dimensional (32×32) tilemaps. All tiles for a background layer are either 8×8 (default) or 16×16 pixels. The tilesize for background layer 1, 2, 3 or 4 is set by bit 4, 5, 6 or 7 respectively of `BGMODE`.
