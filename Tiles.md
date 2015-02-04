@@ -34,4 +34,4 @@ The tile number is used to calculate the address of the tile's character in the 
 
 (Example: character segment 1 corresponds to address 4096, which corresponds to byte offset 8192.)
 
-See also: [Characters.md], [Colors.md], [Background.md], [Sprites.md]
+See also: [[Characters]], [[Colors]], [[Background]], [[Sprites]]
