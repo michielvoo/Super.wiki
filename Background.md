@@ -14,4 +14,4 @@ To pairs of 4 bits in `BG12NBA` or `BG34NBA` refer to the VRAM segment where eac
 
 Each background layer can be enabled or disabled using corresponding bit (0-3) in `TM`.
 
-See also: [Tiles.md]
+See also: [[Tiles]]
