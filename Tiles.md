@@ -20,7 +20,7 @@ Each record in a tilemap is a word. Each tilemap requires 32 × 32 = 1024 record
 (Example: tilemap segment 1 corresponds to address 1024, which corresponds to byte offset 2048.)
 
 Tile data record in tilemap:
-* tile number (10 bits)
+* character number (10 bits)
 * palette number (3 bits)
 * priority bit
 * horizontal flip bit
@@ -28,7 +28,7 @@ Tile data record in tilemap:
 
 ## Characters
 
-The tile number is used to calculate the address of the tile's character in the VRAM. This is calculated relative to the character segment. For the purpose of referring to characters the VRAM can be divided into 8 segments of 8192 bytes each. Character segments are numbered from 0 to 7. To obtain the corresponding VRAM address the segment number is shifted left by 12 (see `BG12NBA` and `BG34NBA` in [Background.md]). 
+The character number is used to calculate the address of the tile's (first) character in the VRAM. This is calculated relative to the character segment. For the purpose of referring to characters the VRAM can be divided into 8 segments of 8192 bytes each. Character segments are numbered from 0 to 7. To obtain the corresponding VRAM address the segment number is shifted left by 12 (see `BG12NBA` and `BG34NBA` in [Background.md]). 
 
 (Example: character segment 1 corresponds to address 4096, which corresponds to byte offset 8192.)
 
