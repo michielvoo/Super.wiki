@@ -8,7 +8,7 @@ The sprite data are 544 bytes stored in 2 tables in OAM. The first table contain
 
 To write a sprite record to table 1, first select table 1 by writing 0 to `OAMADDH`, then write the sprite number multiplied by 2 to `OAMADDL`, and then double-write the first word to `OAMDATA`, followed by a double-write for the second word. The address in `OAMADDL` will be auto-incremented after each double-write.
 
-To write 4 sprite records to table 2, first select table 2 by writing 1 to `OAMADDH`, then write the first sprite's number divided by 4 to `OAMADDL`, and then write the byte to `OAMDATA`. The address in `OAMADDL` will not be auto-incremented when writing only 1 byte.
+To write 4 sprite records to table 2, first select table 2 by writing 1 to `OAMADDH`, then write the first (of the 4) sprite's number divided by 4 to `OAMADDL`, and then write the byte to `OAMDATA`. The address in `OAMADDL` will not be auto-incremented when writing only 1 byte.
 
 Sprite data records in **table 1**:
 - x-coordinate byte
