@@ -46,22 +46,22 @@ Sprites have a color depth of 4 (16 color) so each character is 32 bytes (8 rows
 Sprites that consist or more than 1 character arrange their characters in the following fashion, where A represents top-left, B represents top-right, C represents bottom-left, and D represents bottom-right.
 
             16×16       32×32                      64×64
-            -----   -------------    ---------------------------------
-    Row 0 - A | B   AA AB | BA BB    AAA AAB ABA ABB | BAA BAB BBA BBB
-            --+--         |                          |
-    Row 1 - C | D   AC AD | BC BD    AAC AAD ABC ABD | BAC BAD BBC BBD
-                    ------+------           +        |        +
-            Row 2 - CA CB | DA DB    ACA ACB ADA ADB | BCA BCB BDA BDB
-                          |                          |
-            Row 3 - CC CD | DC DD    ACC ACD ADC ADD | BCC BCD BDC BDD
-                                     ----------------+----------------
-                             Row 4 - CAA CAB CBA CBB | DAA DAB DBA DBB
-                                                     |
-                             Row 5 - CAC CAD CBC CBD | DAC DAD DBC DBD
-                                            +        |        +
-                             Row 6 - CCA CCB CDA CDB | DCA DCB DDA DDB
-                                                     |
-                             Row 7 - CCC CCD CDC CDD | DCC DCD DDC DDD
+            -----   -------------   ---------------------------------
+    Row 0 - A | B   AA AB | BA BB   AAA AAB ABA ABB | BAA BAB BBA BBB
+            --+--         |                         |
+    Row 1 - C | D   AC AD | BC BD   AAC AAD ABC ABD | BAC BAD BBC BBD
+                    ------+------          +        |        +
+            Row 2 - CA CB | DA DB   ACA ACB ADA ADB | BCA BCB BDA BDB
+                          |                         |
+            Row 3 - CC CD | DC DD   ACC ACD ADC ADD | BCC BCD BDC BDD
+                                    ----------------+----------------
+                            Row 4 - CAA CAB CBA CBB | DAA DAB DBA DBB
+                                                    |
+                            Row 5 - CAC CAD CBC CBD | DAC DAD DBC DBD
+                                           +        |        +
+                            Row 6 - CCA CCB CDA CDB | DCA DCB DDA DDB
+                                                    |
+                            Row 7 - CCC CCD CDC CDD | DCC DCD DDC DDD
 
 
 The characters are stored in VRAM, per row, and the rows of multiple sprites are interleaved such that row n starts at 16 characters past the start of row n-1.
