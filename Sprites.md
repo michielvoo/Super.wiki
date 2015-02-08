@@ -10,7 +10,7 @@ To write a sprite record to table 1, first select table 1 by writing 0 to `OAMAD
 
 To write 4 sprite records to table 2, first select table 2 by writing 1 to `OAMADDH`, then write the first (of the 4) sprite's number divided by 4 to `OAMADDL`, and then write the byte to `OAMDATA`. The address in `OAMADDL` will not be auto-incremented when writing only 1 byte.
 
-Sprite data records in **table 1**:
+Sprite data records in **table 1** (low to high):
 - x-coordinate byte
 - y-coordinate byte
 - character number (9 bits)
@@ -19,7 +19,7 @@ Sprite data records in **table 1**:
 - horizontal flip bit
 - vertical flip bit
 
-Sprite data record in **table 2**:
+Sprite data record in **table 2** (low to high):
 - x-coordinate most-significant bit
 - size toggle bit
 
