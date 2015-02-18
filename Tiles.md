@@ -34,9 +34,9 @@ The character number is used to calculate the address of the tile's (first) char
 
 In 16×16 pixel mode a tile consists of 4 characters representing its top-left (A), top-right (B), bottom-left (C) and bottom-right (D) parts. These are stored in VRAM according to the following pattern:
 
-    Tile     :  0  0  1  1  2  2  3  3  4  4  5  5  6  6  7  7  0  0  1  1 ...
-    Tile part:  A  B  .  .  .  .  .  .  .  .  .  .  .  .  .  .  C  D  .  . ...
-    Character:  0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 ...
+    Tile        0   0   1   1   2   2   3   3   4   4   5   5   6   6   7   7   0   0   1   1
+    Part        A   B   .   .   .   .   .   .   .   .   .   .   .   .   .   .   C   D   .   .
+    Character   0   1   2   3   4   5   6   7   8   9  10  11  12  13  14  15  16  17  18  19
 
 The address in VRAM of character B, C and D respectively is:
 

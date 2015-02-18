@@ -6,7 +6,7 @@ An individual background layer can be set to one of 4 possible dimensions: 32×3
 
 The overall size in pixels of a background layer is thus determined by its tile size and dimension settings, and varies between 256×256 and 1024×1024 pixels.
 
-Bits 2-6 of a background layer's screen configuration refer to the VRAM segment where the background layer's (first) tilemap is stored. This 5-bit value is shifted left by 10 to obtain the address of the (first) tilemap in VRAM. 
+Bits 2-6 of a background layer's screen configuration (`BG1SC`, `BG2SC`, `BG3SC` and `BG4SC`) refer to the VRAM segment where the background layer's (first) tilemap is stored. This 5-bit value is shifted left by 10 to obtain the address of the (first) tilemap in VRAM. 
 
 To pairs of 4 bits in `BG12NBA` or `BG34NBA` refer to the VRAM segment where each background layer's characters are stored. This 3-bit value (ignoring the most significant bit) is shifted left by 12 to obtain the address of the first character.
 
