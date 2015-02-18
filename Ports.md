@@ -14,20 +14,38 @@ VRAM
 
 `VMAIN.7`: increment after writing VMDATAH or reading VMDATAREADH
 
-OAM
-- Data is sprite records (2 double-bytes per sprite in table 1, 2 bits per sprite in table 2)
-- Double-read from `OAMDATAREAD`
-- Double-write to `OAMDATA` (buffered)
+# OAM
 
-- Byte-sized table select (`OAMADDH`, only bit 0 is required)
-- Byte-sized address registers (`OAMADDL`, 128 sprites, max value for table 2 is `$1F`)
-- Auto-increment for `OAMADDL` after each double-read/double-write
+This port gives access to the sprite tables. There are 2 sprite tables. The records in sprite table 1 are 32-bit values read and written as 2 double-bytes. The writes are buffered per double-byte. The records in sprite table 2 are 2 bits, read and written per 4 as 1 double-byte. Double reads and double-writes are required for the data in table 1.
+
+To select sprite table 1, set `OAMADDH.0` to zero. To select sprite table 2, set `OAMADDH.0` to 1. 
+
+The address is a single byte set in `OAMADDL` and is incremented automatically after reading or writing a double-byte.
+
+|Select    | 0 in `OAMADDH.0`                |
+|Data      | Double-byte                     |
+|Read      | Double-read from `OAMDATAREAD`  |
+|Write     | Double-write to `OAMDATA`       |
+|Address   | Byte in `OAMADDL`               |
+|Increment | After double-read/double-write  |
 
 
-CGRAM
-- Data is colors (1 double-byte per color)
-- Double-read from `CGDATAREAD`
-- Double-write to `CGDATA`
+|Select    | 1 in `OAMADDH.0`                |
+|Data      | Two bits                        |
+|Read      | Read from `OAMDATAREAD`         |
+|Write     | Write to `OAMDATA`              |
+|Address   | Byte (max `$1F`) in `OAMADDL`   |
+|Increment | After double-read/double-write? |
 
-- Byte-sized address register (`CGADD`, 256 colors)
-- Auto-increment after each double-read/double-write
+
+## CGRAM
+
+This port gives access to colors. A color is a 15-bit value read and written as a double-byte. Double-reads and double-writes are required. 
+
+The address is a single byte and is automatically incremented after reading or writing a double-byte.
+
+|Data      | Double-byte                    |
+|Read      | Double-read from `CGDATAREAD`  |
+|Write     | Double-write to `CGDATA`       |
+|Address   | Byte in `CGADD`                |
+|Increment | After double-read/double-write |
