@@ -4,16 +4,16 @@ Ports are used to transfer data to dedicated memory like CGRAM or OAM. Ports are
 
 This port gives access to the video RAM where tilemaps for background layers and characters for sprites and background layers are stored. Tiles are read and written as double-bytes. Characters are 1, 4 or 8 double-bytes, depending on the color depth.
 
-The address is a double-byte set in `VMADD` (or `VMADDL` and `VMADDH`). The address is incremented automatically after reading or writing either a low byte or a high byte, depending on `VMAIN.7`.
+The address is a double-byte set in `VMADD` (or `VMADDL` and `VMADDH`). The address is incremented automatically after reading or writing either a low byte or a high byte, depending on the timing bit `VMAINC.7`.
 
-|Mode      | `VMAIN.7` is 0                 |
+|Mode      | `VMAINC.7` is 0                |
 |Data      | Double-byte                    |
 |Read      | Read byte from `VMDATAREADL/H` |
 |Write     | Write byte to `VMDATAL/H`      |
 |Address   | Double-byte in `VMADD`         |
 |Increment | After read from or write to L  |
 
-|Mode      | `VMAIN.7` is 1                     |
+|Mode      | `VMAINC.7` is 1                    |
 |Data      | Double-byte                        |
 |Read      | Read double-byte from `VMDATAREAD` |
 |Write     | Write double-byte to `VMDATA`      |
@@ -42,7 +42,7 @@ The address is a single byte set in `OAMADDL` and is incremented automatically a
 |Read      | Read from `OAMDATAREAD`        |
 |Write     | Write to `OAMDATA`             |
 |Address   | Byte in `OAMADDL` (max `$1F`)  |
-|Increment | After read/write               |
+|Increment | After double-read/double-write |
 
 
 ## CGRAM
