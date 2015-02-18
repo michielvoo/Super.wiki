@@ -10,6 +10,6 @@ Bits 2-6 of a background layer's screen configuration (`BG1SC`, `BG2SC`, `BG3SC`
 
 To pairs of 4 bits in `BG12NBA` or `BG34NBA` refer to the VRAM segment where each background layer's characters are stored. This 3-bit value (ignoring the most significant bit) is shifted left by 12 to obtain the address of the first character.
 
-Each background layer can be enabled or disabled using corresponding bit (0-3) in `TM`.
+Each background layer can be enabled or disabled using its corresponding bit (0-3) in `TM`.
 
 See also: [[Tiles]]
