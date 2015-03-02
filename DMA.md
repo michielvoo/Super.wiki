@@ -27,7 +27,7 @@ This implies that both the addresses on the A-bus and the addresses on the B-bus
 
 The DMA transfer settings in register 0 determine the characteristics of the transfer. 
 
-D0-3: Transfer word select (B-bus write mode if D7=0), see table below.
+D0-3: Transfer word (double byte) select (B-bus write mode if D7=0), see table below.
 D3: Type of change to A-bus address if D4=0, 0 means to increment the address, 1 to decrement it.
 D4: A-bus address change during transfer, 0 means to change the address, 1 means to keep it fixed.
 D5: Can be ignored, always set it to 0.

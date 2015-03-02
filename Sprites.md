@@ -1,6 +1,6 @@
 The Super Nintendo supports up to 128 independent sprites. Sprite tables (metadata) is stored in Object Attribute Memory (OAM). The sprites in the sprite tables refer to locations in VRAM and CGRAM for pixel data (stored as characters, see [[Characters]]) and color data respectively (stored as palettes, see [[Colors]]).
 
-Sprite tables in OAM can be read from the `OAMDATAREAD` port and written through the `OAMDATA` port, using the `OAMADDL` and `OAMADDH` addressing registers. The address auto-increments after each read or write. Writes are buffered until the high order byte of the word is written.
+Sprite tables in OAM can be read from the `OAMDATAREAD` port and written through the `OAMDATA` port, using the `OAMADDL` and `OAMADDH` addressing registers. The address auto-increments after each read or write. Writes are buffered until the high order byte of the double byte is written.
 
 ## Sprite tables
 
@@ -82,7 +82,7 @@ Interleaving pattern for 16×16 sprites:
     Part      AAA AAB ABA ABB BAA BAB BBA BBB   .   .   .   .   .   .   .   . AAC ...
     Character   0   1   2   3   4   5   6   7   8   9  10  11  12  13  14  15  16 ...
 
-Every character is 32 bytes (at 4bpp) or 16 words. The address in VRAM of the first character of row n is:
+Every character is 32 bytes (at 4bpp). The address in VRAM of the first character of row n is:
 
     16×16 sprite:   addressof(A) + n × 16 × 8 × 2
     32×32 sprite:  addressof(AA) + n × 16 × 8 × 2

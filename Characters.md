@@ -13,6 +13,6 @@ Characters are stored in VRAM according to the following pattern:
     ...
     row 7 plane 0, plane 1 [, plane 2, 3 [, plane 4, 5, 6, 7]]
 
-Each row requires a word per 2 planes. The starting address of row n of a character in VRAM is:
+Each row requires a double byte per 2 planes. The starting address of row n of a character in VRAM is:
 
     addressof(row 0) + n × (color depth / 2)
