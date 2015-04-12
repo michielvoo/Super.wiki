@@ -41,7 +41,7 @@ Each sprite in the OAM table can be set to 1 of 2 sizes. The sizes that are avai
 
 Sprites have a color depth of 4 (16 color) so each character is 32 bytes (8 rows and 4 planes). Sprites use color palettes 8 through 15 (starting at color address 128 in CGRAM, see [[Colors]]).
 
-Sprites that consist or more than 1 character arrange their characters in the following fashion, where A represents top-left, B represents top-right, C represents bottom-left, and D represents bottom-right.
+Sprites that consist of more than 1 character arrange their characters in the following fashion, where A represents top-left, B represents top-right, C represents bottom-left, and D represents bottom-right.
 
             16×16       32×32                      64×64
             -----   -------------   ---------------------------------
