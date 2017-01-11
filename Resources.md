@@ -1,6 +1,7 @@
 * [ASSEMbler - Home of the obscure](http://assemblergames.com)
 * [Super Nintendo (SNES) Games Database](http://superfamicom.org)
 * [SNES Development](https://wiki.superfamicom.org)
+* [Super NES Programming](https://en.wikibooks.org/wiki/Super_NES_Programming)
 * [OpenEmu - Multiple Video Game System](http://openemu.org)
 * [byuu.org](https://byuu.org)
 * [SNES Directory](http://www.cs.umb.edu/~bazz/snes/)
