@@ -4,11 +4,16 @@ Documentation
 * [Super NES Programming](https://en.wikibooks.org/wiki/Super_NES_Programming)
 * [Fullsnes](http://problemkaputt.de/fullsnes.htm)
 * [Anomie's documents](http://www.romhacking.net/community/548/)
+* [Anomie's Register Doc](http://bin.smwcentral.net/u/4842/regs.txt)
+* [Qwertie's SNES Documentation](https://emu-docs.org/Super%20NES/General/snesdoc.html)
+* [Technical Information: Super Nintendo](http://patpend.net/technical/snes/)
 * [SNES hardware notes](https://raw.githubusercontent.com/Emu-Docs/Emu-Docs/master/Super%20Nintendo%20Entertainment%20System/snestech.txt)
 * [SNES Documents](http://www.zophar.net/documents/snes.html)
 * [bttf/snes_dev](https://github.com/bttf/snes_dev)
+* [docs](http://softpixel.com/~cwright/sianse/docs/)
 * [Super Famicom Sound Manual](http://fdwr.tripod.com/docs/sfsound.txt)
 * [SNES Memory Mapping](http://fdwr.tripod.com/docs/snesmem.txt)
+* [SNES Register Map](http://fdwr.tripod.com/docs/snesmap.txt)
 * [Nintendo SNES Development Manual](http://www.romhacking.net/documents/226/)
 (alternative: [Book I](http://www.dforce3000.de/pub/doc/snes_development_manual_book1.pdf), 
 [Book II](http://www.dforce3000.de/pub/doc/snes_development_manual_book2.pdf))
@@ -47,6 +52,8 @@ Tools
 * [pinobatch/lorom-template](https://github.com/pinobatch/lorom-template)
 * [franckverrot/EmulationResources](https://github.com/franckverrot/EmulationResources/tree/master/consoles/snes)
 * [bazzinotti/SNES-Tracker](https://github.com/bazzinotti/SNES-Tracker)
+* [gilligan/snesdev](https://github.com/gilligan/snesdev)
+* [KarimLUCCIN/snes](https://github.com/KarimLUCCIN/snes)
 
 Hardware
 
