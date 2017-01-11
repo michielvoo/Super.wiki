@@ -8,6 +8,8 @@ The address is a double-byte set in `VMADD` (or `VMADDL` and `VMADDH`). The addr
 
 This port can only be written to in VBlank or during a forced blank. This port can only be read from in VBlank, HBlank or during a forced blank. 
 
+|          |                                                    |
+|----------|----------------------------------------------------|
 |Mode      | `VMAINC.7` is 0                                    |
 |Data      | Double-byte                                        |
 |Read      | Read byte from `VMDATAREADL` and/or `VMDATAREADH`  |
@@ -17,6 +19,8 @@ This port can only be written to in VBlank or during a forced blank. This port c
 
 In this mode the address will increment after accessing only the lower byte, or after accessing the higher byte first followed by the lower byte.
 
+|          |                                                    |
+|----------|----------------------------------------------------|
 |Mode      | `VMAINC.7` is 1                                    |
 |Data      | Double-byte                                        |
 |Read      | Read double-byte from `VMDATAREAD`                 |
@@ -39,6 +43,8 @@ The address is a single byte set in `OAMADDL` and is incremented automatically a
 
 This port can only be written to in VBlank or during a forced blank. This port can only be read from in VBlank, HBlank or during a forced blank.
 
+|          |                                      |
+|----------|--------------------------------------|
 |Select    | `OAMADDH.0` is 0                     |
 |Data      | Double-byte                          |
 |Read      | Double-read from `OAMDATAREAD`       |
@@ -47,6 +53,8 @@ This port can only be written to in VBlank or during a forced blank. This port c
 |Increment | After double-read/double-write       |
 
 
+|          |                                |
+|----------|--------------------------------|
 |Select    | `OAMADDH.0` is 1               |
 |Data      | Byte (data for 4 sprites)      |
 |Read      | Read from `OAMDATAREAD`        |
@@ -63,6 +71,8 @@ The address is a single byte and is automatically incremented after reading or w
 
 This port can only be read from or written to in VBlank, HBlank or during a forced blank.
 
+|          |                                 |
+|----------|---------------------------------|
 |Data      | Double-byte                     |
 |Read      | Double-read from `CGDATAREAD`   |
 |Write     | Double-write to `CGDATA`        |
