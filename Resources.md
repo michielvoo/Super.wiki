@@ -15,4 +15,5 @@
 * [DanielOaks/sneskit](https://github.com/DanielOaks/sneskit)
 * [Optiroc/libSFX](https://github.com/Optiroc/libSFX)
 * [MatthewCallis/snesimg](https://github.com/MatthewCallis/snesimg)
+* [pinobatch/lorom-template](https://github.com/pinobatch/lorom-template)
 * [Quickdev16](https://github.com/optixx/quickdev16/wiki)
