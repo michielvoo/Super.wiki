@@ -6,6 +6,7 @@ Documentation
 * [Anomie's documents](http://www.romhacking.net/community/548/)
 * [SNES hardware notes](https://raw.githubusercontent.com/Emu-Docs/Emu-Docs/master/Super%20Nintendo%20Entertainment%20System/snestech.txt)
 * [SNES Documents](http://www.zophar.net/documents/snes.html)
+* [Super Famicom Sound Manual](http://fdwr.tripod.com/docs/sfsound.txt)
 * [Nintendo SNES Development Manual](http://www.romhacking.net/documents/226/)
 (alternative: [Book I](http://www.dforce3000.de/pub/doc/snes_development_manual_book1.pdf), 
 [Book II](http://www.dforce3000.de/pub/doc/snes_development_manual_book2.pdf))
