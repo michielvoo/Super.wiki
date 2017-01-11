@@ -19,12 +19,12 @@ Forums
 * [ASSEMbler](http://assemblergames.com)
 * [SNESdev](http://forums.nesdev.com/viewforum.php?f=12)
 * [byuu's message board](https://board.byuu.org)
-* [The Brewery](http://nintendoage.com/forum/categories.cfm?catid=22)
-* [SNES Development](http://snesfreaks.com/forum/viewforum.php?f=154)
+* [The Brewery](http://nintendoage.com/forum/categories.cfm?catid=22) (NintendoAge)
+* [SNES Development](http://snesfreaks.com/forum/viewforum.php?f=154) (SNES Freaks)
 
 Tools
 
-* [PVSnesLib Development Wiki](http://www.portabledev.com/wiki/doku.php)
+* [PVSnesLib](http://www.portabledev.com/wiki/doku.php)
 * [optixx/snes-sdk](https://github.com/optixx/snes-sdk)
 * [DanielOaks/sneskit](https://github.com/DanielOaks/sneskit)
 * [Optiroc/libSFX](https://github.com/Optiroc/libSFX)
