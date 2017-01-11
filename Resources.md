@@ -13,4 +13,5 @@
 * [PVSnesLib Development Wiki](http://www.portabledev.com/wiki/doku.php)
 * [optixx/snes-sdk](https://github.com/optixx/snes-sdk)
 * [DanielOaks/sneskit](https://github.com/DanielOaks/sneskit)
+* [MatthewCallis/snesimg](https://github.com/MatthewCallis/snesimg)
 * [Quickdev16](https://github.com/optixx/quickdev16/wiki)
