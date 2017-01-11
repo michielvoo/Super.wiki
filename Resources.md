@@ -12,4 +12,5 @@
 * [SNES Development forum](http://snesfreaks.com/forum/viewforum.php?f=154)
 * [PVSnesLib Development Wiki](http://www.portabledev.com/wiki/doku.php)
 * [optixx/snes-sdk](https://github.com/optixx/snes-sdk)
+* [DanielOaks/sneskit](https://github.com/DanielOaks/sneskit)
 * [Quickdev16](https://github.com/optixx/quickdev16/wiki)
