@@ -11,4 +11,5 @@
 * [The Brewery forum](http://nintendoage.com/forum/categories.cfm?catid=22)
 * [SNES Development forum](http://snesfreaks.com/forum/viewforum.php?f=154)
 * [PVSnesLib Development Wiki](http://www.portabledev.com/wiki/doku.php)
+* [optixx/snes-sdk](https://github.com/optixx/snes-sdk)
 * [Quickdev16](https://github.com/optixx/quickdev16/wiki)
