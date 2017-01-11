@@ -2,6 +2,17 @@ Documentation
 
 * [SNES Development](https://wiki.superfamicom.org)
 * [Super NES Programming](https://en.wikibooks.org/wiki/Super_NES_Programming)
+* [Fullsnes](http://problemkaputt.de/fullsnes.htm)
+* [Anomie's documents](http://www.romhacking.net/community/548/)
+* [SNES hardware notes](https://raw.githubusercontent.com/Emu-Docs/Emu-Docs/master/Super%20Nintendo%20Entertainment%20System/snestech.txt)
+* [SNES Documents](http://www.zophar.net/documents/snes.html)
+* [Nintendo SNES Development Manual](http://www.romhacking.net/documents/226/)
+(alternative: [Book I](http://www.dforce3000.de/pub/doc/snes_development_manual_book1.pdf), 
+[Book II](http://www.dforce3000.de/pub/doc/snes_development_manual_book2.pdf))
+* [PsyQ SNES Development Manual](http://www.romhacking.net/documents/666/)
+* [Programming the 65816](http://wiki.nesdev.com/w/images/7/76/Programmanual.pdf)
+* [A 65816 Primer](http://www.zophar.net/fileuploads/2/10538ivwiu/65816info.txt)
+* [WLA DX Macro Assembler](http://www.villehelin.com/wla.txt)
 
 Emulation
 
@@ -24,12 +35,14 @@ Forums
 
 Tools
 
+* [WLA DX](http://www.villehelin.com/wla.html)
 * [PVSnesLib](http://www.portabledev.com/wiki/doku.php)
 * [optixx/snes-sdk](https://github.com/optixx/snes-sdk)
 * [DanielOaks/sneskit](https://github.com/DanielOaks/sneskit)
 * [Optiroc/libSFX](https://github.com/Optiroc/libSFX)
 * [MatthewCallis/snesimg](https://github.com/MatthewCallis/snesimg)
 * [pinobatch/lorom-template](https://github.com/pinobatch/lorom-template)
+* [franckverrot/EmulationResources](https://github.com/franckverrot/EmulationResources/tree/master/consoles/snes)
 
 Hardware
 
