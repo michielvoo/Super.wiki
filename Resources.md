@@ -46,6 +46,7 @@ Tools
 * [MatthewCallis/snesimg](https://github.com/MatthewCallis/snesimg)
 * [pinobatch/lorom-template](https://github.com/pinobatch/lorom-template)
 * [franckverrot/EmulationResources](https://github.com/franckverrot/EmulationResources/tree/master/consoles/snes)
+* [bazzinotti/SNES-Tracker](https://github.com/bazzinotti/SNES-Tracker)
 
 Hardware
 
