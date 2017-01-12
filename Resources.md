@@ -26,6 +26,7 @@ Documentation
 * [Nintendo SNES Development Manual](http://www.romhacking.net/documents/226/)
 (alternative: [Book I](http://www.dforce3000.de/pub/doc/snes_development_manual_book1.pdf), 
 [Book II](http://www.dforce3000.de/pub/doc/snes_development_manual_book2.pdf))
+* [Super Famicom Development Manual](https://archive.org/details/SFX01SOFTWAREMANUAL)
 * [PsyQ SNES Development Manual](http://www.romhacking.net/documents/666/)
 * [Programming the 65816](http://wiki.nesdev.com/w/images/7/76/Programmanual.pdf)
 * [A 65816 Primer](http://www.zophar.net/fileuploads/2/10538ivwiu/65816info.txt)
