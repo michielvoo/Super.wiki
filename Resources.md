@@ -50,6 +50,7 @@ Forums
 * [byuu's message board](https://board.byuu.org)
 * [The Brewery](http://nintendoage.com/forum/categories.cfm?catid=22) (NintendoAge)
 * [SNES Development](http://snesfreaks.com/forum/viewforum.php?f=154) (SNES Freaks)
+* [SNES Software/Hardware Development](http://www.tototek.com/phpBB2/viewforum.php?f=13)
 
 Tools
 
