@@ -68,4 +68,5 @@ Tools
 
 Hardware
 
+* [Development hardware overview](https://www.flickr.com/photos/151062727@N06/albums)
 * [Quickdev16](https://github.com/optixx/quickdev16/wiki)
