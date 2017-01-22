@@ -30,6 +30,7 @@ Documentation
 * [PsyQ SNES Development Manual](http://www.romhacking.net/documents/666/)
 * [Programming the 65816](http://wiki.nesdev.com/w/images/7/76/Programmanual.pdf)
 * [A 65816 Primer](http://www.zophar.net/fileuploads/2/10538ivwiu/65816info.txt)
+* [65816 code snippets](http://6502org.wikidot.com/software-65816)
 * [WLA DX Macro Assembler](http://www.villehelin.com/wla.txt)
 
 Emulation
@@ -42,6 +43,7 @@ Websites
 * [SNES Directory](http://www.cs.umb.edu/~bazz/snes/)
 * [SNES Central](http://snescentral.com)
 * [Hacking the Super Nintendo](http://sneshack.blogspot.nl)
+* [SNESDEV](http://snesdev.antihero.org)
 
 Forums
 
