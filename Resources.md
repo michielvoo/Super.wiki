@@ -67,7 +67,6 @@ Tools
 * [bazzinotti/SNES-Tracker](https://github.com/bazzinotti/SNES-Tracker)
 * [gilligan/snesdev](https://github.com/gilligan/snesdev)
 * [KarimLUCCIN/snes](https://github.com/KarimLUCCIN/snes)
-* [pinobatch/lorom-template] (https://github.com/pinobatch/lorom-template)
 
 Hardware
 
